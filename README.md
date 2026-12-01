@@ -12,8 +12,8 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | 🐞 **[01-Debugging](./01-Debugging)** | Mastering Visual Studio debugging tools, breakpoints, call stack, and memory inspection. | ✅ Completed |
 | ⚙️ **[02-Functions-Advanced](./02-Functions-Advanced)** | Function declaration vs. definition, default parameters, overloading, and recursion. | ✅ Completed |
 | 🖨️ **[03-Printing-Formatting](./03-Printing-Formatting)** | Advanced formatting with `printf`, `setw`, and `iomanip` manipulators. | ✅ Completed |
-| 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | 🔄 In Progress |
-| 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | ⏳ Pending |
+| 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | ✅ Completed |
+| 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | 🔄 In Progress |
 | 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ⏳ Pending |
 | 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ⏳ Pending |
 | 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and reading/writing/updating text files (`fstream`). | ⏳ Pending |
@@ -125,4 +125,16 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
   * **Lesson #26 - `setw` Manipulator:** Building aligned ASCII console tables using `iomanip` and `setw()`.
 
     <img width="1351" height="353" alt="Les#26" src="https://github.com/user-attachments/assets/9259b9e8-4276-42df-bb31-4c7a2de3eaa1" />
+
+- **Lesson #27 - Two-Dimensional Arrays (`2D Arrays`):**
+  Mastered declaring, populating, and iterating over multi-dimensional matrices using nested `for` loops, combining `printf` and `setw` for clean tabular output:
+
+  * **Formatted 2D Matrix Grid:** Displaying structured rows and columns inside an ASCII bordered box using `setw()` and zero-padded formatting.
+
+    <img width="899" height="379" alt="Les#27" src="https://github.com/user-attachments/assets/1e8ee27a-07ab-4d5e-8904-9c3c7164f2f8" />
+
+
+  * **10x10 Multiplication Table Exercise:** Populating a `10x10` two-dimensional array dynamically and formatting the output matrix cleanly with `printf("%0*d")`.
+
+    <img width="999" height="485" alt="Less#27Ez" src="https://github.com/user-attachments/assets/515a26c2-9d2d-43ea-88dc-7ad902d8daea" />
 
