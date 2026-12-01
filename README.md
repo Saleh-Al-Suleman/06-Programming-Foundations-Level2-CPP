@@ -11,8 +11,8 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | :--- | :--- | :---: |
 | 🐞 **[01-Debugging](./01-Debugging)** | Mastering Visual Studio debugging tools, breakpoints, call stack, and memory inspection. | ✅ Completed |
 | ⚙️ **[02-Functions-Advanced](./02-Functions-Advanced)** | Function declaration vs. definition, default parameters, overloading, and recursion. | ✅ Completed |
-| 🖨️ **[03-Printing-Formatting](./03-Printing-Formatting)** | Advanced formatting with `printf`, `setw`, and `iomanip` manipulators. | 🔄 In Progress |
-| 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | ⏳ Pending |
+| 🖨️ **[03-Printing-Formatting](./03-Printing-Formatting)** | Advanced formatting with `printf`, `setw`, and `iomanip` manipulators. | ✅ Completed |
+| 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | 🔄 In Progress |
 | 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | ⏳ Pending |
 | 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ⏳ Pending |
 | 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ⏳ Pending |
@@ -88,4 +88,41 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
   * **Recursion:** Solving repetitive problems—such as ascending/descending number sequences and power calculation (`MyPower`)—using recursive base cases.
 
       <img width="1104" height="308" alt="Lesson#19" src="https://github.com/user-attachments/assets/3ce822e3-482d-48b1-a5a7-f25ac47af1d3" />
+
+- **Lessons #20 to #26 - Storage Classes & Output Formatting:**
+  Explored variable lifetimes, compiler type deduction, and precision console output formatting:
+
+  * **Lesson #20 - Static Variables:** Preserving local variable state across multiple function calls.
+
+    <img width="633" height="204" alt="Les#20" src="https://github.com/user-attachments/assets/fb999d9b-7cb7-4b83-af37-68c69a37453e" />
+
+
+  * **Lesson #21 - Automatic Variables (`auto`):** Leveraging compiler type deduction for initialized variables.
+
+    <img width="1290" height="230" alt="Les#21" src="https://github.com/user-attachments/assets/dc371fb6-aa49-44c5-9675-313d9eee3b56" />
+
+
+  * **Lesson #22 - Register Variables:** Understanding CPU register optimization hints and modern C++ deprecation.
+
+    <img width="503" height="92" alt="Les#22" src="https://github.com/user-attachments/assets/4628a2ad-9f73-4186-afc0-555df40511f6" />
+
+
+  * **Lesson #23 - Integer Format (`printf`):** Controlling integer output width and zero-padding (`%0*d`, `%*d`).
+
+    <img width="824" height="687" alt="Les#23" src="https://github.com/user-attachments/assets/e365934f-ecc5-4a78-9fd5-9ce151131784" />
+
+
+  * **Lesson #24 - Float Format (`printf`):** Controlling floating-point decimal precision (`%.*f`).
+
+    <img width="888" height="512" alt="Les#24" src="https://github.com/user-attachments/assets/d63eff79-f7b7-4659-8d9f-edb5cafc72b6" />
+
+
+  * **Lesson #25 - String & Char Format (`printf`):** Formatting C-strings (`%s`) and character width alignment (`%*c`).
+
+    <img width="930" height="615" alt="Les#25" src="https://github.com/user-attachments/assets/19412f2d-9770-4e76-a5fc-b94b174c0e57" />
+
+
+  * **Lesson #26 - `setw` Manipulator:** Building aligned ASCII console tables using `iomanip` and `setw()`.
+
+    <img width="1351" height="353" alt="Les#26" src="https://github.com/user-attachments/assets/9259b9e8-4276-42df-bb31-4c7a2de3eaa1" />
 
