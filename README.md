@@ -13,8 +13,8 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | ⚙️ **[02-Functions-Advanced](./02-Functions-Advanced)** | Function declaration vs. definition, default parameters, overloading, and recursion. | ✅ Completed |
 | 🖨️ **[03-Printing-Formatting](./03-Printing-Formatting)** | Advanced formatting with `printf`, `setw`, and `iomanip` manipulators. | ✅ Completed |
 | 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | ✅ Completed |
-| 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | 🔄 In Progress |
-| 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ⏳ Pending |
+| 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | ✅ Completed |
+| 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | 🔄 In Progress |
 | 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ⏳ Pending |
 | 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and reading/writing/updating text files (`fstream`). | ⏳ Pending |
 | 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime`). | ⏳ Pending |
@@ -137,4 +137,46 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
   * **10x10 Multiplication Table Exercise:** Populating a `10x10` two-dimensional array dynamically and formatting the output matrix cleanly with `printf("%0*d")`.
 
     <img width="999" height="485" alt="Less#27Ez" src="https://github.com/user-attachments/assets/515a26c2-9d2d-43ea-88dc-7ad902d8daea" />
+
+- **Lessons #28 to #35 - Dynamic Arrays (`std::vector`):**
+  Mastered dynamic memory containers, struct collections, element manipulation, and iterator traversal:
+
+  * **Lesson #28 - Vector Declaration & Initialization:** Initializing `std::vector` containers and traversing them efficiently using reference-based ranged loops.
+
+    <img width="659" height="150" alt="Less#28" src="https://github.com/user-attachments/assets/ce5546d0-f77e-4a76-bc9c-92da63ead0df" />
+
+
+  * **Lesson #29 - Adding Elements (`push_back`):** Dynamically growing a vector at runtime based on user input.
+
+    <img width="828" height="493" alt="Less#29" src="https://github.com/user-attachments/assets/a880e27b-d2d9-4927-b4f1-273b1669347a" />
+
+
+  * **Lesson #30 - Vector of Structure:** Managing structured records (`vector<stEmployee>`) dynamically in memory.
+
+    <img width="848" height="843" alt="Less#30" src="https://github.com/user-attachments/assets/507c4387-d2c6-422e-ac1d-d45376dcaef5" />
+
+
+  * **Lesson #31 - Removing Elements (`pop_back` & `clear`):** Safely removing trailing elements with `!empty()` checks and clearing containers.
+
+    <img width="808" height="310" alt="Less#31" src="https://github.com/user-attachments/assets/110bc0ba-8b3f-49f9-9c6d-1ca450c6cbb7" />
+
+
+  * **Lesson #32 - Vector Functions:** Inspecting container state using `front()`, `back()`, `size()`, `capacity()`, and `empty()`.
+
+    <img width="882" height="368" alt="Less#32" src="https://github.com/user-attachments/assets/d5c55bc7-2680-4ebf-be23-11a9905b17ad" />
+
+
+  * **Lesson #33 - Accessing Elements (`.at()` vs `[]`):** Comparing bounds-checked `.at()` access against direct subscript `[]` indexing.
+
+    <img width="687" height="590" alt="Less#33" src="https://github.com/user-attachments/assets/1bc51311-2b42-43ed-a259-6242f58dde74" />
+
+
+  * **Lesson #34 - Changing Elements:** Modifying elements in-place via reference loops (`int&`) and direct index assignment.
+
+    <img width="949" height="276" alt="Less#34" src="https://github.com/user-attachments/assets/833064a2-5043-4841-b477-cecc9abd18a4" />
+
+
+  * **Lesson #35 - Vector Iterators:** Traversing vector memory addresses using `begin()`, `end()`, and pointer dereferencing (`*iter`).
+
+    <img width="878" height="188" alt="Less#35" src="https://github.com/user-attachments/assets/21fa781c-c903-4ba7-b0b6-501080651064" />
 
