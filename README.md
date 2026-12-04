@@ -14,8 +14,8 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | 🖨️ **[03-Printing-Formatting](./03-Printing-Formatting)** | Advanced formatting with `printf`, `setw`, and `iomanip` manipulators. | ✅ Completed |
 | 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | ✅ Completed |
 | 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | ✅ Completed |
-| 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | 🔄 In Progress |
-| 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ⏳ Pending |
+| 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ✅ Completed |
+| 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | 🔄 In Progress |
 | 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and reading/writing/updating text files (`fstream`). | ⏳ Pending |
 | 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime`). | ⏳ Pending |
 
@@ -179,4 +179,49 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
   * **Lesson #35 - Vector Iterators:** Traversing vector memory addresses using `begin()`, `end()`, and pointer dereferencing (`*iter`).
 
     <img width="878" height="188" alt="Less#35" src="https://github.com/user-attachments/assets/21fa781c-c903-4ba7-b0b6-501080651064" />
+
+
+- **Lessons #36 to #45 - References & Pointers:**
+  Mastered direct memory addressing, reference aliasing, pointer arithmetic, and pointer integration with arrays, functions, and structs:
+
+  * **Lesson #36 - Call by Reference vs. Value:** Demonstrating how passing by reference (`&`) modifies original variables in memory compared to value copies.
+
+    <img width="741" height="255" alt="Less#36" src="https://github.com/user-attachments/assets/bd97749f-c418-489a-b360-257a9dfd8065" />
+
+
+  * **Lesson #37 - Creating References:** Binding aliases (`int& x = a`) to share identical memory addresses.
+
+    <img width="872" height="316" alt="Less#37" src="https://github.com/user-attachments/assets/20fa6eaf-5df2-465a-8b39-d738f776cbf5" />
+
+  * **Lesson #38 - What is Pointer?:** Declaring pointer variables (`int* p`) to store memory addresses independently.
+
+    <img width="1055" height="257" alt="Less#38" src="https://github.com/user-attachments/assets/8c77e722-514c-494a-aa86-078ae36d727e" />
+
+  * **Lesson #39 - Dereferencing Pointer:** Reading and updating underlying memory values directly via `*p`.
+
+    <img width="915" height="568" alt="Less#39" src="https://github.com/user-attachments/assets/a1c5f786-8fd3-4a25-9984-bb0e14bcc250" />
+
+  * **Lesson #40 - Common Mistakes with Pointers:** Safely initializing pointers with `nullptr` and distinguishing addresses (`p`) from values (`*p`).
+
+    <img width="936" height="182" alt="Less#40" src="https://github.com/user-attachments/assets/f39606be-5be7-48c3-bd91-0257ffe87630" />
+
+  * **Lesson #41 - Pointers vs. References:** Redirecting pointers (`p = &b`) dynamically compared to permanently bound references.
+
+    <img width="977" height="661" alt="Less#41" src="https://github.com/user-attachments/assets/c47c90e7-ad61-4e1c-9dbd-f8dd14685bca" />
+
+  * **Lesson #42 - Pointer to Void (`void*`):** Storing addresses of arbitrary types (`float`, `int`) and retrieving values safely with `static_cast`.
+
+    <img width="985" height="345" alt="Less#42" src="https://github.com/user-attachments/assets/faa6afcd-a689-4905-b2f6-e77cb3d7e3b3" />
+
+  * **Lesson #43 - Call by Reference Using Pointers:** Passing memory addresses (`&a`, `&b`) to swap variables in place.
+
+    <img width="856" height="389" alt="Less#43" src="https://github.com/user-attachments/assets/a3525a3e-f3a0-4b1e-b539-fcdf189b7006" />
+
+  * **Lesson #44 - Pointers and Arrays:** Navigating contiguous array elements using pointer arithmetic (`ptr + i` and `*(ptr + i)`).
+
+    <img width="707" height="607" alt="Less#44" src="https://github.com/user-attachments/assets/60b3ce1c-dcaa-4e78-abf8-fe1a88511c41" />
+
+  * **Lesson #45 - Pointers and Structure:** Accessing structure members via pointers using the arrow operator (`ptr->Member`).
+
+    <img width="950" height="423" alt="Less#45" src="https://github.com/user-attachments/assets/89a6d7a3-e328-408c-984a-6e16a35cb8a7" />
 
