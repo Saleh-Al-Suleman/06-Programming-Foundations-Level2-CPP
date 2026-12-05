@@ -16,8 +16,9 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | ✅ Completed |
 | 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ✅ Completed |
 | 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ✅ Completed |
-| 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and reading/writing/updating text files (`fstream`). | 🔄 In Progress |
-| 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime`). | ⏳ Pending |
+| 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and full CRUD operations on text files (`fstream`). | ✅ Completed |
+| 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime`). | 🔄 In Progress |
+
 
 ---
 
@@ -240,3 +241,55 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
   * **Lesson #48 - Stack vs. Heap:** Demonstrating how C++ manages automatic local storage on the Stack (`&stackVar` and `&heapPtr`) compared to manual, flexible runtime allocations on the Heap (`heapPtr`).
 
     <img width="1260" height="334" alt="Less#48" src="https://github.com/user-attachments/assets/1a94b2df-a198-4b80-8de2-233405f81083" />
+
+- **Lessons #49 to #57 - String Manipulation & File Handling (`fstream`):**
+  Mastered built-in `std::string` methods, `<cctype>` character classification, and persistent file-based CRUD operations integrated with `std::vector`:
+
+  * **Lesson #49 - String Object Common Methods:** Manipulating strings dynamically using `length()`, `at()`, `append()`, `insert()`, `substr()`, `find()`, and `clear()`.
+
+    <img width="1615" height="486" alt="Less#49" src="https://github.com/user-attachments/assets/769892e1-b299-46e0-8ac2-15ba629292a4" />
+
+  * **Lesson #50 - Some CCTYPE Functions (`<cctype>`):** Converting character cases (`toupper`, `tolower`) and classifying characters (`isupper`, `islower`, `isdigit`, `ispunct`).
+
+    <img width="1188" height="437" alt="Less#50" src="https://github.com/user-attachments/assets/782753de-2fb8-496a-b2a8-043440c0130d" />
+
+  * **Lesson #51 - Write Mode (`ios::out`):** Creating text files and writing initial records cleanly using `fstream`.
+
+    <img width="970" height="170" alt="Less#51-1" src="https://github.com/user-attachments/assets/62e22bbb-cdbd-42e6-bc29-d73588d1ceea" />
+
+    <img width="706" height="279" alt="Less#51-2" src="https://github.com/user-attachments/assets/e56dc70c-4094-4e79-a227-451282045434" />
+
+  * **Lesson #52 - Append Mode (`ios::out | ios::app`):** Preserving existing file contents while appending new lines at the end of the file.
+
+    <img width="988" height="179" alt="Less#52-1" src="https://github.com/user-attachments/assets/a389cb9a-75d3-4634-8226-67b285ed565d" />
+    
+    <img width="975" height="350" alt="Less#52-2" src="https://github.com/user-attachments/assets/25c66ee4-44a2-4f29-a281-f1882cb017b5" />
+
+
+  * **Lesson #53 - Read Mode (`ios::in`):** Reading file contents line by line safely via `getline()` and displaying them on the console.
+
+    <img width="1025" height="418" alt="Less#53" src="https://github.com/user-attachments/assets/97cbc487-53c0-48f7-89a1-1d9bcbd759f3" />
+
+  * **Lesson #54 - Load Data From File to Vector:** Parsing file lines into an in-memory `std::vector<string>` passed by reference for efficient manipulation.
+
+    <img width="976" height="406" alt="Less#54" src="https://github.com/user-attachments/assets/7f692f33-7550-47aa-a939-0c7706f7c5cb" />
+
+  * **Lesson #55 - Save Vector to File:** Persisting updated vector elements back to disk while filtering out empty records.
+
+    <img width="976" height="511" alt="Less#55-1" src="https://github.com/user-attachments/assets/1bfc7a8c-20a6-49ca-a86a-0e46070772be" />
+    
+    <img width="623" height="395" alt="Less#55-2" src="https://github.com/user-attachments/assets/22cab0d7-e749-4d12-b6a0-a0599f48825f" />
+
+  * **Lesson #56 - Delete Record From File:** Implementing record deletion using the `Load -> Filter -> Save` architecture.
+
+    <img width="967" height="743" alt="Less#56-1" src="https://github.com/user-attachments/assets/00c03d7a-d1b9-461e-b273-c7271dae9b43" />
+
+    <img width="411" height="368" alt="Less#56-2" src="https://github.com/user-attachments/assets/1e943a43-afd1-4a59-8bd6-a64c4a781e4f" />
+
+  * **Lesson #57 - Update Record in File:** Modifying specific records in place within text files and verifying changes.
+
+    <img width="984" height="694" alt="Less#57-1" src="https://github.com/user-attachments/assets/287c07f0-87ff-4f44-9fd2-cabd488fd13c" />
+
+    <img width="477" height="297" alt="Less#57-2" src="https://github.com/user-attachments/assets/f335822d-424a-46ce-b0ff-420eaa0f11c1" />
+
+
