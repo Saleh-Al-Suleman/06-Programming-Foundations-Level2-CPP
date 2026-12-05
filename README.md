@@ -17,7 +17,7 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ✅ Completed |
 | 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ✅ Completed |
 | 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and full CRUD operations on text files (`fstream`). | ✅ Completed |
-| 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime`). | 🔄 In Progress |
+| 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime` and `tm`). | ✅ Completed |
 
 
 ---
@@ -292,4 +292,19 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 
     <img width="477" height="297" alt="Less#57-2" src="https://github.com/user-attachments/assets/f335822d-424a-46ce-b0ff-420eaa0f11c1" />
 
+- **Lessons #58 to #59 - Date & Time Management (`<ctime>`):**
+  Mastered retrieving system timestamps, converting between Local and UTC time formats, and parsing individual calendar components via the `tm` structure:
+
+  * **Lesson #58 - Datetime (Local / UTC Time):** Retrieving epoch timestamps (`time_t`) and formatting readable Local (`ctime`) and UTC/GMT (`gmtime`, `asctime`) strings.
+
+    <img width="1099" height="197" alt="Less#58" src="https://github.com/user-attachments/assets/fd02e242-49c3-4a80-ad07-f9338779e39f" />
+
+  * **Lesson #59 - Datetime Structure (`tm`):** Extracting and formatting granular date/time fields (`tm_year`, `tm_mon`, `tm_mday`, `tm_hour`, `tm_min`, `tm_sec`) via pointer access (`now->`).
+
+    <img width="870" height="484" alt="Less#59" src="https://github.com/user-attachments/assets/849400c5-b30d-48ca-a2bf-19f058f1bf7a" />
+
+---
+
+## 🏆 Course Completion Summary
+All **9 modules (59 lessons)** of **06 - Programming Foundations Level 2 (C++)** have been successfully implemented, tested, and documented. Ready for **Course 07: Algorithms & Problem Solving Level 3**!
 
