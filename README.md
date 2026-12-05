@@ -15,8 +15,8 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 | 📊 **[04-Arrays-Advanced](./04-Arrays-Advanced)** | Two-dimensional arrays and multi-dimensional data handling. | ✅ Completed |
 | 📦 **[05-Vectors](./05-Vectors)** | Dynamic arrays using `std::vector`, adding/removing elements, and vector iterators. | ✅ Completed |
 | 🧠 **[06-References-Pointers](./06-References-Pointers)** | Call by value vs. reference, pointers arithmetic, pointers with arrays, structs, and functions. | ✅ Completed |
-| 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | 🔄 In Progress |
-| 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and reading/writing/updating text files (`fstream`). | ⏳ Pending |
+| 💾 **[07-Dynamic-Memory](./07-Dynamic-Memory)** | Dynamic memory allocation (`new` and `delete`) for variables and arrays. | ✅ Completed |
+| 📝 **[08-Strings-And-Files](./08-Strings-And-Files)** | String object methods, `cctype` functions, and reading/writing/updating text files (`fstream`). | 🔄 In Progress |
 | 🕒 **[09-Date-And-Time](./09-Date-And-Time)** | Working with local/UTC date and time structures (`ctime`). | ⏳ Pending |
 
 ---
@@ -225,3 +225,18 @@ The goal of this repository is to master advanced C++ concepts—such as debuggi
 
     <img width="950" height="423" alt="Less#45" src="https://github.com/user-attachments/assets/89a6d7a3-e328-408c-984a-6e16a35cb8a7" />
 
+
+- **Lessons #46 to #48 - Dynamic Memory Management:**
+  Mastered manual runtime memory allocation and deallocation on the heap, dynamic array sizing, and understanding memory layout architecture:
+
+  * **Lesson #46 - Dynamic Memory Allocation (`new` and `delete`):** Allocating single variables dynamically at runtime using `new` and safely freeing memory with `delete` to prevent memory leaks.
+
+    <img width="1098" height="365" alt="Less#46" src="https://github.com/user-attachments/assets/4c0f9935-6d52-40e2-8560-9d9959c0e579" />
+
+  * **Lesson #47 - Dynamic Arrays (`new` and `delete[]`):** Dynamically sizing arrays based on runtime user input (`new float[numStudents]`), iterating through elements via pointer arithmetic, and releasing the entire block via `delete[]`.
+
+    <img width="969" height="600" alt="Less#47" src="https://github.com/user-attachments/assets/ea2b8e39-4742-48e9-908f-17900b389cfd" />
+
+  * **Lesson #48 - Stack vs. Heap:** Demonstrating how C++ manages automatic local storage on the Stack (`&stackVar` and `&heapPtr`) compared to manual, flexible runtime allocations on the Heap (`heapPtr`).
+
+    <img width="1260" height="334" alt="Less#48" src="https://github.com/user-attachments/assets/1a94b2df-a198-4b80-8de2-233405f81083" />
