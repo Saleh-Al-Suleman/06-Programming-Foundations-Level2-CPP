@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="07-Dynamic-Memory.vcxproj" Id="75984cbe-6059-47bb-a542-bf682d2a9ce9" />
+</Solution>
